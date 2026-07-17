@@ -1,0 +1,5 @@
+git status : Untuk mengecek posisi branch dan melihat warna file (merah/hijau) [].
+git add . : Untuk menyaring semua perubahan file masuk ke staging area [].
+git commit -m "pesan" : Untuk mengunci dan menyimpan perubahan kode di komputer [].
+git push : Untuk mengirimkan hasil kode yang sudah dikunci ke GitHub [].
+git branch : Untuk mengecek nama branch Anda saat ini.
