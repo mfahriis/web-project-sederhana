@@ -1,0 +1,81 @@
+Tentu, ini adalah ide yang sangat bagus! Cara terbaik untuk menguasai Git bukan dengan menghafal teorinya, melainkan dengan membangun memori otot (muscle memory) tangan Anda lewat latihan rutin.
+Berikut adalah program latihan "7 Hari Jago Git & GitHub" yang dirancang khusus selama 30 menit per hari. Setiap hari fokus pada satu skenario nyata yang sering dihadapi oleh pengembang Laravel.
+------------------------------
+## 🗓️ Jadwal Latihan 7 Hari (30 Menit/Hari)## Hari 1: Ritual Harian (Add, Commit, Push)
+
+* Tujuan: Memperkuat ingatan alur dasar tanpa melihat catatan.
+* Latihan:
+1. Buat folder baru, lakukan git init.
+   2. Buat file belajar.txt, isi teks bebas.
+   3. Lakukan git status, git add ., git commit -m "pesan".
+   4. Buat repo baru di GitHub, lalu hubungkan dengan git remote add origin <link>.
+   5. Lakukan git push -u origin main.
+   6. Ubah isi file, lakukan shortcut git commit -am "update" dan cukup ketik git push.
+
+## Hari 2: Menjinakkan .gitignore
+
+* Tujuan: Melancarkan teknik menyembunyikan file rahasia dan folder besar.
+* Latihan:
+1. Buat folder proyek tiruan.
+   2. Buat file .env (isi kata sandi tiruan) dan folder node_modules/ (isi file teks kosong di dalamnya).
+   3. Buat file .gitignore menggunakan CMD (type nul > .gitignore).
+   4. Isi .gitignore dengan .env dan /node_modules.
+   5. Ketik git status untuk memastikan kedua hal rahasia/besar tersebut berwarna abu-abu atau tidak terdeteksi oleh Git.
+
+## Hari 3: Manajemen Branch (Eksperimen Aman)
+
+* Tujuan: Terbiasa membuat fitur tanpa mengganggu kode utama.
+* Latihan:
+1. Di proyek Hari 1, cek branch aktif dengan git branch.
+   2. Buat dan pindah ke cabang baru: git switch -c fitur-kontak.
+   3. Buat file baru kontak.txt. Simpan dengan git add dan git commit.
+   4. Push langsung cabang tersebut ke internet: git push -u origin fitur-kontak.
+   5. Pindah kembali ke branch utama dengan git switch main. Lihat apakah file kontak.txt menghilang di komputer Anda (itu normal!).
+
+## Hari 4: Menghadapi dan Menyelesaikan Merge Conflict
+
+* Tujuan: Menghilangkan rasa takut saat kode bentrok dengan menyimulasikan konflik secara sengaja.
+* Latihan:
+1. Ulangi langkah simulasi konflik yang kita pelajari sebelumnya (buat satu file yang sama di dua branch berbeda, ubah baris yang sama dengan tulisan berbeda).
+   2. Lakukan git merge.
+   3. Buka file yang bentrok di VS Code, pilih kode yang mau dipertahankan, hapus tanda panah <<<<<<< dan =======.
+   4. Selesaikan dengan git add dan git commit.
+
+## Hari 5: Mesin Waktu (Membatalkan Kesalahan)
+
+* Tujuan: Mengetahui cara menyelamatkan diri jika tidak sengaja salah ketik atau salah commit.
+* Latihan:
+1. Buat perubahan di sebuah file, lalu batalkan editan tersebut sebelum di-commit menggunakan git restore nama_file.
+   2. Sengaja lakukan commit yang salah, lalu batalkan commit tersebut tanpa menghapus kodenya menggunakan git reset --soft HEAD~1.
+   3. Ubah pesan commit terakhir yang typo menggunakan git commit --amend -m "pesan yang benar".
+
+## Hari 6: Alur Kerja Kolaborasi (Clone & Pull)
+
+* Tujuan: Menyimulasikan cara kerja jika Anda punya teman satu tim.
+* Latihan:
+1. Masuk ke halaman GitHub Anda, edit file README.md langsung di web GitHub (simulasikan seolah-olah ini adalah perubahan dari teman tim Anda).
+   2. Buka CMD di komputer Anda, tarik perubahan tersebut menggunakan git pull.
+   3. Buat repositori publik milik orang lain di GitHub (misal proyek open source kecil), lalu coba lakukan git clone <link> ke folder baru di komputer Anda.
+
+## Hari 7: Ujian Mandiri Tanpa Catatan
+
+* Tujuan: Menguji apakah memori otot Anda sudah terbentuk.
+* Latihan:
+1. Buat proyek Laravel tiruan dari awal.
+   2. Buat file .gitignore dan sembunyikan file .env.
+   3. Buat branch baru bernama fitur-laravel.
+   4. Buat commit di branch tersebut, lalu push ke GitHub.
+   5. Masuk ke web GitHub dan lakukan Pull Request serta Merge ke branch main secara visual.
+
+------------------------------
+## 💡 Tips Agar Konsisten
+
+* Pasang alarm pengingat di ponsel Anda pada jam yang sama setiap hari (misal jam 8 malam setelah kuliah/santai).
+* Jangan menambah durasi latihan melebihi 30 menit agar Anda tidak merasa jenuh atau stres.
+
+Bagaimana, apakah Anda siap memulai Hari ke-1 malam ini atau besok?
+
+* Minta panduan detail untuk perintah Hari ke-1 jika ingin langsung mulai
+* Melihat cara membuat pengingat otomatis di kalender untuk program ini
+
+
